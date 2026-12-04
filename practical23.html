@@ -1,0 +1,95 @@
+/*Perform maintenance of the deployed website by updating webpage content, checking
+and correcting broken links, validating HTML and CSS, and verifying accessibility and
+responsive behavior across different screen sizes*/
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Maintenance</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #333;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+        .content {
+            background-color: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 600px;
+            border-radius: 8px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+        @media screen and (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+            main {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>College Website</h1>
+        <p>Welcome to our updated website</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="home" class="content">
+            <h2>Home</h2>
+            <p>Welcome to our college website. 
+            Find the latest college updates and information here.</p>
+        </section>
+        <section id="about" class="content">
+            <h2>About Us</h2>
+            <p>Our college provides quality education 
+            and various learning opportunities.</p>
+            <img src="college.jpg" alt="College building">
+        </section>
+        <section id="contact" class="content">
+            <h2>Contact Us</h2>
+            <p>Email:  abc@gmail.com</p>
+            <a href="https://www.google.com">Visit Google</a>
+        </section>
+    </main>
+    <footer>
+        <p>Website Maintenance Completed</p>
+    </footer>
+</body>
+</html>
