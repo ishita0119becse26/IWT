@@ -1,0 +1,90 @@
+/*Deploy a tested and optimized static website on GitHub Pages. Create and configure
+the repository, upload the required website files*/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Static Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 12px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 25px;
+            text-align: center;
+        }
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media screen and (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+            section {
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Static Website</h1>
+        <p>Welcome to My Website</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Home</h2>
+        <p>This is my first deployed static website.</p>
+        <button onclick="alert('Welcome to my website!')">
+            Click Here
+        </button>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>This website is created using HTML5 and CSS3.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: abc@gmail.com</p>
+    </section>
+    <footer>
+        <p>Copyright 2026 My Website</p>
+    </footer>
+</body>
+</html>
