@@ -1,0 +1,74 @@
+/*Enhance the student registration form by implementing HTML5 validation using
+required, pattern, min, max, minlength, maxlength, email, and other appropriate
+attributes.*/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+        <label>Full Name:</label>
+        <input type="text" name="name"
+               placeholder="Enter your name"
+               required minlength="3" maxlength="30"
+               pattern="[A-Za-z ]+">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email"
+               required>
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password"
+               required minlength="8" maxlength="20">
+        <br><br>
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               placeholder="Enter 10 digit number"
+               pattern="[0-9]{10}"
+               required>
+        <br><br>
+        <label>Age:</label>
+        <input type="number" name="age"
+               min="16" max="30" required>
+        <br><br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="BCA">BCA</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="BBA">BBA</option>
+            <option value="MCA">MCA</option>
+        </select>
+        <br><br>
+        <label>Address:</label>
+        <textarea name="address"
+                  placeholder="Enter your address"
+                  minlength="10" maxlength="100"
+                  required></textarea>
+        <br><br>
+        <label>Postal Code:</label>
+        <input type="text" name="postal"
+               pattern="[0-9]{6}"
+               maxlength="6" required>
+        <br><br>
+        <input type="checkbox" required>
+        I agree to the terms and conditions.
+        <br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
