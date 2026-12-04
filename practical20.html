@@ -1,0 +1,267 @@
+/*Acollege website has been developed using HTML5 and CSS3, but some elements are
+incorrectly aligned, links are not working, and the webpage contains HTML and CSS
+errors. Identify and correct the errors using Browser Developer Tools and validate the
+corrected HTML and CSS code.*/
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CHITKARA UNIVERSITY WEBSITE</title>
+
+    <style>
+        /* General CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #e63946;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        /* Sections */
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            scroll-margin-top: 20px;
+        }
+
+        h2 {
+            color: #142d4e;
+            margin-bottom: 15px;
+        }
+
+        /* Course Cards */
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #e8f0fe;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #142d4e;
+            margin-bottom: 10px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: #e63946;
+            color: white;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #142d4e;
+        }
+
+        /* Contact Form */
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .courses {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 15px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CHITKARA UNIVERSITY</h1>
+        <p>Knowledge | Excellence | Success</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#courses">Courses</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to Chitkara University</h2>
+            <p>
+                Chitkara University provides quality education and
+                excellent learning opportunities to students.
+                Our aim is to develop knowledge, skills and confidence.
+            </p>
+            <a href="#about" class="btn">Learn More</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Our College</h2>
+            <p>
+                Our college offers modern facilities, experienced
+                faculty members, laboratories, libraries and
+                various extracurricular activities.
+            </p>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Our Courses</h2>
+
+            <div class="courses">
+
+                <div class="card">
+                    <h3>BCA</h3>
+                    <p>Bachelor of Computer Applications</p>
+                </div>
+
+                <div class="card">
+                    <h3>B.Tech</h3>
+                    <p>Bachelor of Technology</p>
+                </div>
+
+                <div class="card">
+                    <h3>BBA</h3>
+                    <p>Bachelor of Business Administration</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Admission Section -->
+        <section id="admission">
+            <h2>Admission Information</h2>
+            <p>
+                Admissions are open for eligible students.
+                Contact the college office for details.
+            </p>
+            <a href="#contact" class="btn">Apply Now</a>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          rows="4" placeholder="Enter your message"
+                          required></textarea>
+
+                <button type="submit" class="btn">
+                    Submit
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy;2027 Chitkara University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
