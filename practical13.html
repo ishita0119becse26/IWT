@@ -1,0 +1,91 @@
+/*Design a product/service card layout using margins, padding, borders, backgrounds,
+width, height, and the CSS box-sizing property*/
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Demonstration</title>
+    <style>
+         
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: darkblue;
+            text-align: center;
+            font-size: 32px;
+        }
+        .box {
+            background-color: lightblue;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+        }
+        #special {
+            color: purple;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        .external {
+            background-color: #fff2cc;
+            padding: 20px;
+            margin: 15px;
+            border: 2px solid orange;
+            border-radius: 10px;
+        }
+        .external h2 {
+            color: #d35400;
+            font-family: Georgia, serif;
+            text-transform: uppercase;
+        }
+        .external p {
+            color: #333333;
+            font-size: 16px;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+        footer {
+            text-align: center;
+            color: white;
+            background-color: #263238;
+            padding: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to CSS Styling</h1>
+    <div class="box">
+        <h2>Internal CSS</h2>
+        <p>
+            This section is styled using internal CSS.
+            It demonstrates selectors, colors, margins,
+            padding and font sizes.
+        </p>
+    </div>
+    <div class="box">
+        <h2>Inline CSS</h2>
+        <p style="color: green; font-size: 20px; font-weight: bold;">
+            This paragraph uses inline CSS to change its
+            color, font size and font weight.
+        </p>
+    </div>
+    <div class="box">
+        <h2>CSS Selectors</h2>
+        <p id="special">
+            This paragraph is styled using an ID selector.
+        </p>
+    </div>
+    <div class="external">
+        <h2>CSS Styling</h2>
+        <p>
+            This section demonstrates typography and
+            text styling using CSS properties.
+        </p>
+    </div>
+    <footer>
+        <p>Created using HTML and CSS</p>
+    </footer>
+</body>
+</html>
