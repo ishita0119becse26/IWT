@@ -1,0 +1,70 @@
+/*Create a webpage and style it using inline, internal, and external CSS, demonstrating
+selectors, colors, units, typography, and basic text styling*/
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Demonstration</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: darkblue;
+            text-align: center;
+            font-size: 32px;
+        }
+        .box {
+            background-color: lightblue;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+        }
+        #special {
+            color: purple;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to CSS Styling</h1>
+    <div class="box">
+        <h2>Internal CSS</h2>
+        <p>
+            This section is styled using internal CSS.
+            It demonstrates class selectors, element selectors,
+            colors, margins, padding and font sizes.
+        </p>
+    </div>
+    <div class="box">
+        <h2>Inline CSS</h2>
+        <p style="color: green; font-size: 20px; font-weight: bold;">
+            This paragraph uses inline CSS to change its color,
+            font size and font weight.
+        </p>
+    </div>
+    <div class="box">
+        <h2>CSS Selectors</h2>
+        <p id="special">
+            This paragraph is styled using an ID selector.
+        </p>
+    </div>
+    <div class="external">
+        <h2>External CSS</h2>
+        <p>
+            This section is styled using an external CSS file.
+            It demonstrates typography and text styling.
+        </p>
+    </div>
+    <footer>
+        <p>Created using HTML and CSS</p>
+    </footer>
+</body>
+</html>
