@@ -1,0 +1,189 @@
+/*A news portal needs to work across mobile phones, tablets, and desktops. Create a
+responsive webpage using viewport units, relative units, breakpoints, and media
+queries.*/
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+        header {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 3vh 2vw;
+        }
+        header h1 {
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+        nav {
+            background-color: #e63946;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 1rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+        .news-section {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        .news-card {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .news-card img {
+            width: 100%;
+            height: 12rem;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .news-card h2 {
+            color: #142d4e;
+            font-size: 1.3rem;
+            margin: 0.8rem 0;
+        }
+        .news-card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        aside {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            height: fit-content;
+        }
+        aside h2 {
+            color: #e63946;
+            margin-bottom: 1rem;
+        }
+        aside ul {
+            padding-left: 1.2rem;
+            line-height: 2;
+        }
+        footer {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+        @media screen and (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .container {
+                grid-template-columns: 1fr;
+                width: 94%;
+            }
+            .news-section {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media screen and (max-width: 480px) {
+            header h1 {
+                font-size: 1.6rem;
+            }
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.8rem;
+            }
+            .container {
+                width: 95%;
+                margin: 1rem auto;
+            }
+            .news-section {
+                grid-template-columns: 1fr;
+            }
+            .news-card img {
+                height: 10rem;
+            }
+            .news-card h2 {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DAILY NEWS</h1>
+        <p>Your Daily Source of Information</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">National</a>
+        <a href="#">International</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+    <div class="container">
+        <main class="news-section">
+            <article class="news-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQCphfFY6XcY610FSMZ-4-xTF3C8IvVsrcou8oqhKVhl4NQHgIQrDCt0k&s=10" alt="Technology">
+                <h2>Technology News</h2>
+                <p>Read the latest updates about technology, artificial intelligence and digital innovation.</p>
+            </article>
+            <article class="news-card">
+                <img src="https://marketplace.canva.com/r1b1I/MAEyrIr1b1I/1/tl/canva-sports-item-assortment-MAEyrIr1b1I.jpg" alt="Sports">
+                <h2>Sports News</h2>
+                <p>Get the latest updates about cricket, football and other sports events.</p>
+            </article>
+            <article class="news-card">
+                <img src="https://agentixsolutions.in/education_123.png" alt="Education">
+                <h2>Education News</h2>
+                <p>Stay updated about examinations, admissions and educational developments.</p>
+            </article>
+            <article class="news-card">
+                <img src="https://www.shutterstock.com/image-illustration/world-news-text-earth-background-600w-554502211.jpg" alt="World News">
+                <h2>World News</h2>
+                <p>Know about important events and current affairs happening around the world.</p>
+            </article>
+        </main>
+        <aside>
+            <h2>Trending News</h2>
+            <ul>
+                <li>Latest Technology Updates</li>
+                <li>Cricket News</li>
+                <li>Education Updates</li>
+                <li>World Headlines</li>
+                <li>Entertainment News</li>
+            </ul>
+        </aside>
+    </div>
+    <footer>
+        <p>&copy; 2026 Daily News Portal. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
