@@ -1,0 +1,156 @@
+/*Develop a website by applying CSS transforms, transitions, and keyframe animations
+to images, buttons, cards, and other interface elements*/
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation and Effects</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+            text-align: center;
+        }
+        header {
+            background-color: #243b67;
+            color: white;
+            padding: 30px;
+            animation: slideDown 1.5s ease;
+        }
+        header h1 {
+            font-size: 32px;
+        }
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 40px;
+        }
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .card img:hover {
+            transform: scale(1.1) rotate(3deg);
+        }
+        button {
+            background-color: #e63946;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin-top: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.4s,
+                        transform 0.4s;
+        }
+        button:hover {
+            background-color: #142d4e;
+            transform: scale(1.1);
+        }
+        .circle {
+            width: 70px;
+            height: 70px;
+            background-color: orange;
+            border-radius: 50%;
+            margin: 20px auto;
+            animation: rotate 3s linear infinite;
+        }
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        .moving-text {
+            color: #243b67;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 20px;
+            animation: moveText 3s ease-in-out infinite alternate;
+        }
+        @keyframes moveText {
+            from {
+                transform: translateX(-30px);
+            }
+            to {
+                transform: translateX(30px);
+            }
+        }
+        footer {
+            background-color: #243b67;
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CSS Transform, Transition & Animation</h1>
+        <p>Explore Interactive Web Design</p>
+    </header>
+    <h2 style="margin-top: 30px;">Animated Cards</h2>
+    <div class="container">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnk1ZZA1_wOWAQ5VO0WJJ2AAhrRq8iNP8IJN7Ps8R9RQ&s=10" alt="Nature">
+            <h2>Nature</h2>
+            <p>Hover over the image to see the zoom and rotation effect.</p>
+            <button>Explore</button>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTayRzu18L5UQ05XlncDxNDdkGmLOMrX3eOn7-n-4X19QhYZAxAx5tvBtg&s=10" alt="Technology">
+            <h2>Technology</h2>
+            <p>Hover over this card to see the transform effect.</p>
+            <button>Explore</button>
+        </div>
+        <div class="card">
+            <img src="https://www.peoplesuniversity.edu.in/wp-content/uploads/2026/02/budget2026.jpg" alt="Education">
+            <h2>Education</h2>
+            <p>CSS transitions make the interface attractive.</p>
+            <button>Explore</button>
+        </div>
+    </div>
+    <h2>Keyframe Animation</h2>
+    <div class="circle"></div>
+    <p class="moving-text">
+        Welcome to Animated Web Design!
+    </p>
+    <footer>
+        <p>&copy; 2026 CSS Animation Website</p>
+    </footer>
+</body>
+</html>
