@@ -1,0 +1,104 @@
+/*A responsive college event webpage contains multiple images, CSS files, and media
+resources. Test the webpage on different browsers and screen sizes, identify
+compatibility issues, and optimize its images, CSS, and media resources to improve
+loading performance*/
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Webpage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+        .events {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .event {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+        }
+        .event img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media(max-width: 600px) {
+            .event {
+                width: 100%;
+            }
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>College Event 2026</h1>
+    <p>Welcome to Our College Events</p>
+</header>
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Events</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</nav>
+<div class="container">
+    <h2>Upcoming Events</h2>
+    <div class="events">
+        <div class="event">
+            <img src="event1.jpg" alt="Cultural Event" loading="lazy">
+            <h3>Cultural Fest</h3>
+            <p>Enjoy music and dance performances.</p>
+        </div>
+        <div class="event">
+            <img src="event2.jpg" alt="Sports Event" loading="lazy">
+            <h3>Sports Day</h3>
+            <p>Participate in exciting sports activities.</p>
+        </div>
+        <div class="event">
+            <img src="event3.jpg" alt="Technical Event" loading="lazy">
+            <h3>Technical Fest</h3>
+            <p>Show your technical skills.</p>
+        </div>
+    </div>
+</div>
+<footer>
+    <p>Copyright 2026 College Events</p>
+</footer>
+</body>
+</html>
