@@ -1,0 +1,112 @@
+/*Develop a responsive food menu or product catalogue using CSS Flexbox for
+alignment, spacing, direction, wrapping, and sizing*/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Menu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff1e6;
+            margin: 0;
+        }
+        header {
+            background-color: #e85d04;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+        .item {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px #cccccc;
+        }
+        .item h2 {
+            color: #d9480f;
+        }
+        .item p {
+            color: #555555;
+            line-height: 1.5;
+        }
+        .item h3 {
+            color: green;
+        }
+        footer {
+            background-color: #9d3c05;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .item {
+                width: 90%;
+            }
+            header h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Food Menu</h1>
+        <p>Enjoy Delicious Food Every Day!</p>
+    </header>
+    <main>
+        <div class="container">
+            <div class="item">
+                <h2>Pizza</h2>
+                <p>Delicious cheese pizza with fresh toppings.</p>
+                <h3>Price: Rs. 199</h3>
+            </div>
+            <div class="item">
+                <h2>Burger</h2>
+                <p>Fresh vegetable burger with crispy patty.</p>
+                <h3>Price: Rs. 99</h3>
+            </div>
+            <div class="item">
+                <h2>Pasta</h2>
+                <p>Creamy white sauce pasta with herbs.</p>
+                <h3>Price: Rs. 149</h3>
+            </div>
+            <div class="item">
+                <h2>Sandwich</h2>
+                <p>Healthy sandwich with fresh vegetables.</p>
+                <h3>Price: Rs. 79</h3>
+            </div>
+            <div class="item">
+                <h2>French Fries</h2>
+                <p>Crispy and delicious salted fries.</p>
+                <h3>Price: Rs. 89</h3>
+            </div>
+            <div class="item">
+                <h2>Ice Cream</h2>
+                <p>Cold and creamy vanilla ice cream.</p>
+                <h3>Price: Rs. 59</h3>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Thank you for visiting our food menu!</p>
+    </footer>
+</body>
+</html>
